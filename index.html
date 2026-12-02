@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Movie Search App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>🎬 Movie Search App</h1>
+
+    <div class="top-bar">
+        <input type="text" id="search" placeholder="Search Movie">
+        <button onclick="searchMovie()">Search</button>
+        <button onclick="showFavorites()">❤️ Favorites</button>
+    </div>
+
+    <div id="details"></div>
+
+    <div id="movies"></div>
+
+    <div class="pagination">
+        <button onclick="previousPage()">Previous</button>
+        <span id="page">1</span>
+        <button onclick="nextPage()">Next</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
